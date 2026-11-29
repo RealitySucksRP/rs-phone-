@@ -12,7 +12,7 @@
 
 **RS Phone** is a full-source FiveM roleplay smartphone from RealitySucksRP. It combines player communication, camera and video capture, persistent media, banking, social apps, maps, businesses and emergency services with a deployable Drone and Recon surveillance system.
 
-> **RS Phone v4.15.16 is free with full source.** Get the complete resource from [GitHub Releases](https://github.com/RealitySucksRP/rs-phone-/releases/latest/download/rs-phone.zip) or the [official free Tebex listing](https://reality-sucks-rp-webstore.tebex.io/package/7628037). The free full-source license permits own-server use and modifications. Redistribution and resale remain restricted.
+> **RS Phone v4.17.14 is free with full source.** Get the complete resource from [GitHub Releases](https://github.com/RealitySucksRP/rs-phone-/releases/latest/download/rs-phone.zip) or the [official free Tebex listing](https://reality-sucks-rp-webstore.tebex.io/package/7628037). The free full-source license permits own-server use and modifications. Redistribution and resale remain restricted.
 
 ## Key features
 
@@ -60,7 +60,7 @@ Images are from the official [RealitySucksRP Tebex gallery](https://reality-suck
 - **Game:** FiveM GTA V Legacy and Enhanced; OneSync
 - **Frameworks:** Qbox, QBCore, ESX and standalone fallback
 - **Inventory:** ox_inventory and qb-inventory integrations
-- **Resource manifest version:** `4.15.16`
+- **Resource manifest version:** `4.17.14`
 - **Core dependencies declared by supplied manifest:** `oxmysql`, `ox_lib` and `screencapture`, with OneSync enabled
 - **Voice:** compatible live-voice resource required for voice calling
 - **Optional integrations:** configured separately when the relevant economy, garage, housing, racing, dispatch or other provider is installed
